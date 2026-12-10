@@ -1,5 +1,5 @@
 import streamlit as st
-st.title("Split&Go")
+st.title("Hola")
 st.write("Reparte os gastos cos teus amigos")
 
 st.header("Gastos da saída")
